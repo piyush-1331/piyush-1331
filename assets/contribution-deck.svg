@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title description">
+  <title id="title">Top repository commit contributions in the last 365 days</title>
+  <desc id="description">A 3D-style grid of up to eight public GitHub repositories, ranked by commit contributions from the last 365 days and refreshed automatically.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10152f"/><stop offset=".56" stop-color="#171638"/><stop offset="1" stop-color="#092b3d"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c2448"/><stop offset="1" stop-color="#121b33"/></linearGradient>
+    <linearGradient id="accent0" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#83f0ed"/><stop offset="1" stop-color="#428bd7"/></linearGradient>
+<linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4a3ff"/><stop offset="1" stop-color="#6b57c9"/></linearGradient>
+<linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb3cf"/><stop offset="1" stop-color="#c44e9a"/></linearGradient>
+<linearGradient id="accent3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe09a"/><stop offset="1" stop-color="#d9864b"/></linearGradient>
+<linearGradient id="accent4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9de7b7"/><stop offset="1" stop-color="#45a873"/></linearGradient>
+<linearGradient id="accent5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bcacff"/><stop offset="1" stop-color="#806dcc"/></linearGradient>
+<linearGradient id="accent6" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb8a4"/><stop offset="1" stop-color="#d77b76"/></linearGradient>
+<linearGradient id="accent7" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ee0ff"/><stop offset="1" stop-color="#4886cf"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-25%" width="130%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+      @keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+      .tile{transform-box:fill-box;transform-origin:center;filter:url(#shadow);animation:hover 5s ease-in-out infinite}
+      @media(prefers-reduced-motion:reduce){.tile{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="620" rx="24" fill="url(#bg)"/>
+  <text x="31" y="36" fill="#81e8f0" font-size="12" font-weight="700" letter-spacing="3">REPOSITORY ACTIVITY · LAST 365 DAYS</text>
+  <text x="1168" y="37" text-anchor="end" fill="#aeb7da" font-size="11" letter-spacing="1">UPDATED 2027-01-01 · COMMITS</text>
+
+  <g class="tile" style="animation-delay:-0.0s">
+    <rect x="30" y="65" width="558" height="108" rx="16" fill="#080c1d" stroke="#83f0ed" stroke-opacity=".5"/>
+    <rect x="30" y="60" width="558" height="108" rx="16" fill="url(#card)" stroke="#83f0ed" stroke-opacity=".55"/>
+    <path d="M31 75Q31 61 46 61H557" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="51" y="99" fill="#f7f8ff" font-size="19" font-weight="700">Arjuna</text>
+    <text x="52" y="120" fill="#aab5d7" font-size="11">piyush-1331/Arjuna</text>
+    <rect x="52" y="140" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="52" y="140" width="140" height="4" rx="2" fill="url(#accent0)"/>
+    <g transform="translate(435 85)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent0)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#428bd7"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#83f0ed" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#83f0ed" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#428bd7" fill-opacity=".9"/>
+    </g>
+    <text x="542" y="104" text-anchor="middle" fill="#83f0ed" font-size="24" font-weight="800">40</text>
+    <text x="542" y="123" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-0.6s">
+    <rect x="612" y="65" width="558" height="108" rx="16" fill="#080c1d" stroke="#c4a3ff" stroke-opacity=".5"/>
+    <rect x="612" y="60" width="558" height="108" rx="16" fill="url(#card)" stroke="#c4a3ff" stroke-opacity=".55"/>
+    <path d="M613 75Q613 61 628 61H1139" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="633" y="99" fill="#f7f8ff" font-size="19" font-weight="700">Majestic</text>
+    <text x="634" y="120" fill="#aab5d7" font-size="11">piyush-1331/Majestic</text>
+    <rect x="634" y="140" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="634" y="140" width="63" height="4" rx="2" fill="url(#accent1)"/>
+    <g transform="translate(1017 85)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent1)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#6b57c9"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#c4a3ff" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#c4a3ff" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#6b57c9" fill-opacity=".9"/>
+    </g>
+    <text x="1124" y="104" text-anchor="middle" fill="#c4a3ff" font-size="24" font-weight="800">18</text>
+    <text x="1124" y="123" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-1.2s">
+    <rect x="30" y="205" width="558" height="108" rx="16" fill="#080c1d" stroke="#ffb3cf" stroke-opacity=".5"/>
+    <rect x="30" y="200" width="558" height="108" rx="16" fill="url(#card)" stroke="#ffb3cf" stroke-opacity=".55"/>
+    <path d="M31 215Q31 201 46 201H557" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="51" y="239" fill="#f7f8ff" font-size="19" font-weight="700">BookSphere</text>
+    <text x="52" y="260" fill="#aab5d7" font-size="11">piyush-1331/BookSphere</text>
+    <rect x="52" y="280" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="52" y="280" width="24" height="4" rx="2" fill="url(#accent2)"/>
+    <g transform="translate(435 225)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent2)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#c44e9a"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#ffb3cf" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#ffb3cf" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#c44e9a" fill-opacity=".9"/>
+    </g>
+    <text x="542" y="244" text-anchor="middle" fill="#ffb3cf" font-size="24" font-weight="800">7</text>
+    <text x="542" y="263" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-1.7999999999999998s">
+    <rect x="612" y="205" width="558" height="108" rx="16" fill="#080c1d" stroke="#ffe09a" stroke-opacity=".5"/>
+    <rect x="612" y="200" width="558" height="108" rx="16" fill="url(#card)" stroke="#ffe09a" stroke-opacity=".55"/>
+    <path d="M613 215Q613 201 628 201H1139" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="633" y="239" fill="#f7f8ff" font-size="19" font-weight="700">Complaint-Solver</text>
+    <text x="634" y="260" fill="#aab5d7" font-size="11">piyush-1331/Complaint-Solver</text>
+    <rect x="634" y="280" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="634" y="280" width="21" height="4" rx="2" fill="url(#accent3)"/>
+    <g transform="translate(1017 225)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent3)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#d9864b"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#ffe09a" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#ffe09a" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#d9864b" fill-opacity=".9"/>
+    </g>
+    <text x="1124" y="244" text-anchor="middle" fill="#ffe09a" font-size="24" font-weight="800">6</text>
+    <text x="1124" y="263" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-0.0s">
+    <rect x="30" y="345" width="558" height="108" rx="16" fill="#080c1d" stroke="#9de7b7" stroke-opacity=".5"/>
+    <rect x="30" y="340" width="558" height="108" rx="16" fill="url(#card)" stroke="#9de7b7" stroke-opacity=".55"/>
+    <path d="M31 355Q31 341 46 341H557" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="51" y="379" fill="#f7f8ff" font-size="19" font-weight="700">AgentHire-AI</text>
+    <text x="52" y="400" fill="#aab5d7" font-size="11">piyush-1331/AgentHire-AI</text>
+    <rect x="52" y="420" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="52" y="420" width="14" height="4" rx="2" fill="url(#accent4)"/>
+    <g transform="translate(435 365)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent4)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#45a873"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#9de7b7" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#9de7b7" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#45a873" fill-opacity=".9"/>
+    </g>
+    <text x="542" y="384" text-anchor="middle" fill="#9de7b7" font-size="24" font-weight="800">4</text>
+    <text x="542" y="403" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-0.6s">
+    <rect x="612" y="345" width="558" height="108" rx="16" fill="#080c1d" stroke="#bcacff" stroke-opacity=".5"/>
+    <rect x="612" y="340" width="558" height="108" rx="16" fill="url(#card)" stroke="#bcacff" stroke-opacity=".55"/>
+    <path d="M613 355Q613 341 628 341H1139" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="633" y="379" fill="#f7f8ff" font-size="19" font-weight="700">AgentTrust-Escrow-Network</text>
+    <text x="634" y="400" fill="#aab5d7" font-size="11">piyush-1331/AgentTrust-Escrow-Network</text>
+    <rect x="634" y="420" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="634" y="420" width="14" height="4" rx="2" fill="url(#accent5)"/>
+    <g transform="translate(1017 365)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent5)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#806dcc"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#bcacff" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#bcacff" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#806dcc" fill-opacity=".9"/>
+    </g>
+    <text x="1124" y="384" text-anchor="middle" fill="#bcacff" font-size="24" font-weight="800">4</text>
+    <text x="1124" y="403" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-1.2s">
+    <rect x="30" y="485" width="558" height="108" rx="16" fill="#080c1d" stroke="#ffb8a4" stroke-opacity=".5"/>
+    <rect x="30" y="480" width="558" height="108" rx="16" fill="url(#card)" stroke="#ffb8a4" stroke-opacity=".55"/>
+    <path d="M31 495Q31 481 46 481H557" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="51" y="519" fill="#f7f8ff" font-size="19" font-weight="700">Valut-X</text>
+    <text x="52" y="540" fill="#aab5d7" font-size="11">piyush-1331/Valut-X</text>
+    <rect x="52" y="560" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="52" y="560" width="14" height="4" rx="2" fill="url(#accent6)"/>
+    <g transform="translate(435 505)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent6)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#d77b76"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#ffb8a4" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#ffb8a4" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#d77b76" fill-opacity=".9"/>
+    </g>
+    <text x="542" y="524" text-anchor="middle" fill="#ffb8a4" font-size="24" font-weight="800">4</text>
+    <text x="542" y="543" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+
+  <g class="tile" style="animation-delay:-1.7999999999999998s">
+    <rect x="612" y="485" width="558" height="108" rx="16" fill="#080c1d" stroke="#8ee0ff" stroke-opacity=".5"/>
+    <rect x="612" y="480" width="558" height="108" rx="16" fill="url(#card)" stroke="#8ee0ff" stroke-opacity=".55"/>
+    <path d="M613 495Q613 481 628 481H1139" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
+    <text x="633" y="519" fill="#f7f8ff" font-size="19" font-weight="700">GameQuest</text>
+    <text x="634" y="540" fill="#aab5d7" font-size="11">piyush-1331/GameQuest</text>
+    <rect x="634" y="560" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="634" y="560" width="10" height="4" rx="2" fill="url(#accent7)"/>
+    <g transform="translate(1017 505)" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
+      <path d="m0 13 17-10 18 10-17 11Z" fill="url(#accent7)"/>
+      <path d="m0 13 18 11v23L0 36Z" fill="#4886cf"/>
+      <path d="M35 13 18 24v23l17-11Z" fill="#8ee0ff" fill-opacity=".72"/>
+      <path d="m16 0 18-10 18 10-18 11Z" fill="#8ee0ff" fill-opacity=".88"/>
+      <path d="M34 11 52 0v22L34 33Z" fill="#4886cf" fill-opacity=".9"/>
+    </g>
+    <text x="1124" y="524" text-anchor="middle" fill="#8ee0ff" font-size="24" font-weight="800">3</text>
+    <text x="1124" y="543" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="618.5" rx="23.25" fill="none" stroke="#c4d1ff" stroke-opacity=".24" stroke-width="1.5"/>
+</svg>
