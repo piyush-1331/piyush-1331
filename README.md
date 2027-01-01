@@ -31,15 +31,57 @@ I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Bar
   <img src="https://img.shields.io/badge/CSS3-171b33?style=for-the-badge&logo=css3&logoColor=1572b6" alt="CSS3">
 </div>
 
-## ◈ Things I've built
+## ◈ Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/piyush-1331/BookSphere"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-booksphere.svg" width="100%" alt="BookSphere — a full-stack app for discovering, searching, and managing books"></a>
+      <br>
+      <a href="https://github.com/piyush-1331/BookSphere">⌘ Source</a>
+      &nbsp;·&nbsp;
+      <a href="https://booksphere-hv7e.onrender.com/">↗ Live demo</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/piyush-1331/AgentHire-AI"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-agenthire.svg" width="100%" alt="AgentHire AI — an AI agent marketplace exploring verified agents and escrow payments"></a>
+      <br>
+      <a href="https://github.com/piyush-1331/AgentHire-AI">⌘ Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/piyush-1331/Arjuna"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-arjuna.svg" width="100%" alt="Arjuna — a healthcare coordination and clinical decision-support project"></a>
+      <br>
+      <a href="https://github.com/piyush-1331/Arjuna">⌘ Source</a>
+      &nbsp;·&nbsp;
+      <a href="https://piyush-1331.github.io/Arjuna/">↗ Live prototype</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/piyush-1331/Majestic"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-majestic.svg" width="100%" alt="Majestic — a Flask interior-design and furniture e-commerce application"></a>
+      <br>
+      <a href="https://github.com/piyush-1331/Majestic">⌘ Source</a>
+    </td>
+  </tr>
+</table>
+
+## ✧ Repositories I've contributed to
+
+**2026 commit contributions** · each repository is linked below its 3D card.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/contribution-deck-2026.svg" width="100%" alt="A 3D-style contribution card grid showing 2026 commits: Arjuna 40, Majestic 18, software-engineering-git-practical- 16, BookSphere 7, Complaint-Solver 6, food-delivery-tdd 5, AgentTrust-Escrow-Network 4, and AgentHire-AI 4">
+</div>
 
 <div align="center">
 
-<a href="https://github.com/piyush-1331/BookSphere"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-booksphere.svg" width="49%" alt="BookSphere — a full-stack app for discovering, searching, and managing books"></a>
-<a href="https://github.com/piyush-1331/AgentHire-AI"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-agenthire.svg" width="49%" alt="AgentHire AI — an AI agent marketplace exploring verified agents and escrow payments"></a>
-<a href="https://github.com/piyush-1331/Arjuna"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-arjuna.svg" width="49%" alt="Arjuna — a healthcare coordination and clinical decision-support project"></a>
-<a href="https://piyush-1331.github.io/Arjuna/"><img src="https://img.shields.io/badge/EXPLORE%20ARJUNA-LIVE%20PROTOTYPE-171b33?style=for-the-badge&logo=github&logoColor=72e5ff" alt="Explore the Arjuna live prototype"></a>
-<a href="https://booksphere-hv7e.onrender.com/"><img src="https://img.shields.io/badge/EXPLORE%20BOOKSPHERE-LIVE%20DEMO-171b33?style=for-the-badge&logo=render&logoColor=72e5ff" alt="Explore the BookSphere live demo"></a>
+[Arjuna](https://github.com/piyush-1331/Arjuna) ·
+[Majestic](https://github.com/piyush-1331/Majestic) ·
+[Software Engineering Git Practical](https://github.com/piyush-1331/software-engineering-git-practical-) ·
+[BookSphere](https://github.com/piyush-1331/BookSphere) ·
+[Complaint Solver](https://github.com/piyush-1331/Complaint-Solver) ·
+[Food Delivery TDD](https://github.com/piyush-1331/food-delivery-tdd) ·
+[AgentTrust Escrow Network](https://github.com/piyush-1331/AgentTrust-Escrow-Network) ·
+[AgentHire AI](https://github.com/piyush-1331/AgentHire-AI)
 
 </div>
 
