@@ -66,24 +66,26 @@ I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Bar
 
 ## ✧ Repositories I've contributed to
 
-**2026 commit contributions** · the links below the 3D card grid open each repository.
+**Public commit contributions over the last 365 days** · refreshed automatically every six hours.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/contribution-deck-2026.svg" width="100%" alt="A 3D-style contribution card grid showing 2026 commits: Arjuna 40, Majestic 18, software-engineering-git-practical- 16, BookSphere 7, Complaint-Solver 6, food-delivery-tdd 5, AgentTrust-Escrow-Network 4, and AgentHire-AI 4">
+<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/contribution-deck.svg" width="100%" alt="A 3D-style card chart of top public GitHub repositories and commit contributions from the last 365 days">
 </div>
 
+<!-- contribution-links:start -->
 <div align="center">
 
-[Arjuna](https://github.com/piyush-1331/Arjuna) ·
-[Majestic](https://github.com/piyush-1331/Majestic) ·
-[Software Engineering Git Practical](https://github.com/piyush-1331/software-engineering-git-practical-) ·
-[BookSphere](https://github.com/piyush-1331/BookSphere) ·
-[Complaint Solver](https://github.com/piyush-1331/Complaint-Solver) ·
-[Food Delivery TDD](https://github.com/piyush-1331/food-delivery-tdd) ·
-[AgentTrust Escrow Network](https://github.com/piyush-1331/AgentTrust-Escrow-Network) ·
-[AgentHire AI](https://github.com/piyush-1331/AgentHire-AI)
+<a href="https://github.com/piyush-1331/Arjuna">Arjuna</a> ·
+<a href="https://github.com/piyush-1331/Majestic">Majestic</a> ·
+<a href="https://github.com/piyush-1331/BookSphere">BookSphere</a> ·
+<a href="https://github.com/piyush-1331/Complaint-Solver">Complaint-Solver</a> ·
+<a href="https://github.com/piyush-1331/AgentHire-AI">AgentHire-AI</a> ·
+<a href="https://github.com/piyush-1331/AgentTrust-Escrow-Network">AgentTrust-Escrow-Network</a> ·
+<a href="https://github.com/piyush-1331/Valut-X">Valut-X</a> ·
+<a href="https://github.com/piyush-1331/GameQuest">GameQuest</a>
 
 </div>
+<!-- contribution-links:end -->
 
 ## ✧ Learning & highlights
 
