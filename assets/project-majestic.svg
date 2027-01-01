@@ -13,7 +13,8 @@
   </defs>
   <rect width="600" height="190" rx="20" fill="url(#bg)"/>
   <circle cx="493" cy="91" r="62" fill="#f09f9f" opacity=".14" filter="url(#glow)"/>
-  <g class="chair" transform="translate(414 40)" stroke="#ffe7dc" stroke-opacity=".72" stroke-linejoin="round">
+  <g transform="translate(414 40)">
+  <g class="chair" stroke="#ffe7dc" stroke-opacity=".72" stroke-linejoin="round">
     <path d="m0 35 63-32 91 43-63 34Z" fill="#18192c" stroke="none" opacity=".65"/>
     <path d="M23 22 76 0l49 24-53 27Z" fill="url(#sofa)"/>
     <path d="m72 51 53-27v34L72 86Z" fill="#b46078"/>
@@ -24,6 +25,7 @@
     <path d="m112 69 13-7v26l-13 8Z" fill="#805d73"/>
     <path d="m32 83 10 6v29l-10-6Zm75-20 9-5v29l-9 5Z" fill="#d99a78"/>
     <path d="m42 72 36 20m-36 13 36 20" fill="none" stroke="#ffe7dc" stroke-opacity=".4"/>
+  </g>
   </g>
   <text x="32" y="47" fill="#ffc391" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">FLASK · INTERIORS · E-COMMERCE</text>
   <text x="30" y="96" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="750">Majestic</text>
