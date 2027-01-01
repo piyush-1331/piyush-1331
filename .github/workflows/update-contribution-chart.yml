@@ -1,0 +1,43 @@
+name: Refresh profile contribution chart
+
+on:
+  schedule:
+    - cron: "17 0,6,12,18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/update_contribution_deck.py"
+      - ".github/workflows/update-contribution-chart.yml"
+      - "README.md"
+      - "assets/contribution-deck.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate the rolling contribution chart
+        run: python .github/scripts/update_contribution_deck.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save updated chart and repository links
+        run: |
+          if git diff --quiet -- README.md assets/contribution-deck.svg; then
+            echo "Contribution chart is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/contribution-deck.svg
+          git commit -m "Refresh profile contribution chart"
+          git push
