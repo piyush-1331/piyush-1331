@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/profile-hero.svg" width="100%" alt="Piyush Patel — Software Developer and Computer Science student, surrounded by glowing 3D code-inspired artwork">
+<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/profile-hero.svg" width="100%" alt="Piyush Patel — Software Developer, surrounded by glowing 3D code-inspired artwork">
 
 <br>
 
@@ -14,7 +14,7 @@
 
 <img src="./assets/header-about.svg" width="100%" alt="A little about me">
 
-<img src="./assets/about.svg" width="100%" alt="B.Tech CSE student at ITM (SLS) Baroda University, exploring full-stack development, AI and product design">
+<img src="./assets/about.svg" width="100%" alt="Exploring full-stack development, AI and product design, building useful applications">
 
 <br>
 
@@ -89,12 +89,6 @@
 
 </div>
 <!-- contribution-links:end -->
-
-<br>
-
-<img src="./assets/header-learning.svg" width="100%" alt="Learning and highlights">
-
-<img src="./assets/highlights.svg" width="100%" alt="Google Study Jam 2025 skill badges, Skills4Future Edunet certification, Gemini Certified Student, HachITM hackathon certificate">
 
 <br>
 

@@ -65,10 +65,10 @@
     </g>
     <g transform="translate(76 78)">
       <rect x="0" y="0" width="48" height="3" rx="2" fill="url(#edge)"/>
-      <text x="0" y="32" fill="#88e6f1" font-size="13" font-weight="700" letter-spacing="4">COMPUTER SCIENCE · VADODARA, INDIA</text>
+      <text x="0" y="32" fill="#88e6f1" font-size="13" font-weight="700" letter-spacing="4">VADODARA, INDIA</text>
       <text x="-2" y="116" fill="#fff" font-size="68" font-weight="800" letter-spacing="1">PIYUSH</text>
       <text x="-2" y="184" fill="#fff" font-size="68" font-weight="800" letter-spacing="1">PATEL<tspan fill="#7de6f0">.</tspan></text>
-      <text x="2" y="224" fill="#c4c6e4" font-size="16" letter-spacing="3">SOFTWARE DEVELOPER <tspan fill="#737da8">/</tspan> CSE STUDENT</text>
+      <text x="2" y="224" fill="#c4c6e4" font-size="16" letter-spacing="3">SOFTWARE DEVELOPER</text>
       <text class="mono" x="2" y="277" fill="#9da5ca" font-size="14">turning ideas into useful things</text>
       <text class="mono cursor" x="248" y="277" fill="#70e7ef" font-size="16">▍</text>
     </g>
