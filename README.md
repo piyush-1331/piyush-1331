@@ -66,7 +66,7 @@ I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Bar
 
 ## ✧ Repositories I've contributed to
 
-**2026 commit contributions** · each repository is linked below its 3D card.
+**2026 commit contributions** · the links below the 3D card grid open each repository.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/contribution-deck-2026.svg" width="100%" alt="A 3D-style contribution card grid showing 2026 commits: Arjuna 40, Majestic 18, software-engineering-git-practical- 16, BookSphere 7, Complaint-Solver 6, food-delivery-tdd 5, AgentTrust-Escrow-Network 4, and AgentHire-AI 4">
