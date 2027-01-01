@@ -1,55 +1,62 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:10152f,50:5b4bdb,100:28c5d8&text=Piyush%20Patel&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=SOFTWARE%20DEVELOPER%20%7C%20CSE%20STUDENT&descAlignY=60&descSize=15" alt="Animated purple and cyan banner for Piyush Patel">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=72E5FF&center=true&vCenter=true&width=520&lines=Building+useful+things+with+code;Exploring+web+development+and+AI;Always+learning%2C+always+building" alt="Animated tagline: building with code, exploring web development and AI, and always learning">
+<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/profile-hero.svg" width="100%" alt="Piyush Patel — Software Developer and Computer Science student, surrounded by glowing 3D code-inspired artwork">
 
 <br>
 
-<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-<img src="https://img.shields.io/badge/Location-Vadodara%2C%20India-171B33?style=for-the-badge&logo=googlemaps&logoColor=72E5FF" alt="Location: Vadodara, India">
+<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-8b7cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+&nbsp;
+<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-171b33?style=for-the-badge&logo=googlemaps&logoColor=72e5ff" alt="Based in Vadodara, India">
 
 </div>
 
-## ✦ About me
+## ✦ A little about me
 
-I'm a Computer Science student who enjoys turning ideas into useful applications. I explore full-stack development, experiment with new technologies, and keep learning by building.
+I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Baroda University**. I enjoy taking an idea from a sketch to a working product—especially with web technologies—and learning something new along the way.
 
-- 🎓 Studying Computer Science and Engineering
-- 💻 Interested in web development, software, and AI
-- 🚀 Always exploring a new idea or building a project
+- **Currently exploring:** full-stack development, AI, and thoughtful product design
+- **I like building:** useful applications with clear, approachable interfaces
+- **Based in:** Vadodara, Gujarat, India
 
-## ⌘ Tech I work with
+## ⌘ My tech toolkit
 
 <div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-171B33?style=for-the-badge&logo=typescript&logoColor=72E5FF" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-171B33?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-171B33?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
-  <img src="https://img.shields.io/badge/React-171B33?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-171B33?style=for-the-badge&logo=nodedotjs&logoColor=83CD29" alt="Node.js">
-  <img src="https://img.shields.io/badge/HTML5-171B33?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-171B33?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
-  <img src="https://img.shields.io/badge/Java-171B33?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
+  <img src="https://img.shields.io/badge/TypeScript-171b33?style=for-the-badge&logo=typescript&logoColor=72e5ff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-171b33?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-171b33?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-171b33?style=for-the-badge&logo=nodedotjs&logoColor=83cd29" alt="Node.js">
+  <img src="https://img.shields.io/badge/Python-171b33?style=for-the-badge&logo=python&logoColor=ffd43b" alt="Python">
+  <img src="https://img.shields.io/badge/Java-171b33?style=for-the-badge&logo=openjdk&logoColor=ed8b00" alt="Java">
+  <img src="https://img.shields.io/badge/HTML5-171b33?style=for-the-badge&logo=html5&logoColor=e34f26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-171b33?style=for-the-badge&logo=css3&logoColor=1572b6" alt="CSS3">
 </div>
 
-## ✧ Selected projects
+## ◈ Things I've built
 
 <div align="center">
 
-| Project | Explore |
-|:--|:--|
-| **BookSphere** | [View repository](https://github.com/piyush-1331/BookSphere) |
-| **AgentHire-AI** | [View repository](https://github.com/piyush-1331/AgentHire-AI) |
-| **DaatSense-AI** | [View repository](https://github.com/piyush-1331/DaatSense-AI) |
-| **Majestic** | [View repository](https://github.com/piyush-1331/Majestic) |
+<a href="https://github.com/piyush-1331/BookSphere"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-booksphere.svg" width="49%" alt="BookSphere — a full-stack app for discovering, searching, and managing books"></a>
+<a href="https://github.com/piyush-1331/AgentHire-AI"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-agenthire.svg" width="49%" alt="AgentHire AI — an AI agent marketplace exploring verified agents and escrow payments"></a>
+<a href="https://github.com/piyush-1331/Arjuna"><img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/project-arjuna.svg" width="49%" alt="Arjuna — a healthcare coordination and clinical decision-support project"></a>
+<a href="https://piyush-1331.github.io/Arjuna/"><img src="https://img.shields.io/badge/EXPLORE%20ARJUNA-LIVE%20PROTOTYPE-171b33?style=for-the-badge&logo=github&logoColor=72e5ff" alt="Explore the Arjuna live prototype"></a>
+<a href="https://booksphere-hv7e.onrender.com/"><img src="https://img.shields.io/badge/EXPLORE%20BOOKSPHERE-LIVE%20DEMO-171b33?style=for-the-badge&logo=render&logoColor=72e5ff" alt="Explore the BookSphere live demo"></a>
 
 </div>
 
+## ✧ Learning & highlights
+
+- Google Study Jam 2025 — skill badges
+- Skills4Future — Edunet program certification
+- Gemini Certified Student — Google Education certificate
+- HachITM — hackathon certificate
+
 <div align="center">
 
-### Let's build something meaningful.
+### Have an idea worth building?
 
-<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-171B33?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories"></a>
+<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-8b7cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
+&nbsp;
+<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-171b33?style=for-the-badge&logo=github&logoColor=white" alt="Browse my GitHub repositories"></a>
 
 <sub>Curiosity in. Good ideas out.</sub>
 
