@@ -64,6 +64,12 @@ I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Bar
   </tr>
 </table>
 
+## ◆ My contributions in 3D
+
+<div align="center">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D graph of my GitHub contributions">
+</div>
+
 ## ✧ Repositories I've contributed to
 
 **Public commit contributions over the last 365 days** · refreshed automatically every six hours.
