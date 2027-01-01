@@ -10,28 +10,21 @@
 
 </div>
 
-## ✦ A little about me
+<br>
 
-I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Baroda University**. I enjoy taking an idea from a sketch to a working product—especially with web technologies—and learning something new along the way.
+<img src="./assets/header-about.svg" width="100%" alt="A little about me">
 
-- **Currently exploring:** full-stack development, AI, and thoughtful product design
-- **I like building:** useful applications with clear, approachable interfaces
-- **Based in:** Vadodara, Gujarat, India
+<img src="./assets/about.svg" width="100%" alt="B.Tech CSE student at ITM (SLS) Baroda University, exploring full-stack development, AI and product design">
 
-## ⌘ My tech toolkit
+<br>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-171b33?style=for-the-badge&logo=typescript&logoColor=72e5ff" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-171b33?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-171b33?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-171b33?style=for-the-badge&logo=nodedotjs&logoColor=83cd29" alt="Node.js">
-  <img src="https://img.shields.io/badge/Python-171b33?style=for-the-badge&logo=python&logoColor=ffd43b" alt="Python">
-  <img src="https://img.shields.io/badge/Java-171b33?style=for-the-badge&logo=openjdk&logoColor=ed8b00" alt="Java">
-  <img src="https://img.shields.io/badge/HTML5-171b33?style=for-the-badge&logo=html5&logoColor=e34f26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-171b33?style=for-the-badge&logo=css3&logoColor=1572b6" alt="CSS3">
-</div>
+<img src="./assets/header-toolkit.svg" width="100%" alt="My tech toolkit">
 
-## ◈ Featured projects
+<img src="./assets/toolkit.svg" width="100%" alt="TypeScript, JavaScript, React, Node.js, Python, Java, HTML5 and CSS3">
+
+<br>
+
+<img src="./assets/header-projects.svg" width="100%" alt="Featured projects">
 
 <table>
   <tr>
@@ -64,13 +57,17 @@ I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Bar
   </tr>
 </table>
 
-## ◆ My contributions in 3D
+<br>
+
+<img src="./assets/header-3d.svg" width="100%" alt="My contributions in 3D">
 
 <div align="center">
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D graph of my GitHub contributions">
 </div>
 
-## ✧ Repositories I've contributed to
+<br>
+
+<img src="./assets/header-repos.svg" width="100%" alt="Repositories I've contributed to">
 
 **Public commit contributions over the last 365 days** · refreshed automatically every six hours.
 
@@ -93,21 +90,20 @@ I'm pursuing a **B.Tech in Computer Science and Engineering** at **ITM (SLS) Bar
 </div>
 <!-- contribution-links:end -->
 
-## ✧ Learning & highlights
+<br>
 
-- Google Study Jam 2025 — skill badges
-- Skills4Future — Edunet program certification
-- Gemini Certified Student — Google Education certificate
-- HachITM — hackathon certificate
+<img src="./assets/header-learning.svg" width="100%" alt="Learning and highlights">
+
+<img src="./assets/highlights.svg" width="100%" alt="Google Study Jam 2025 skill badges, Skills4Future Edunet certification, Gemini Certified Student, HachITM hackathon certificate">
+
+<br>
 
 <div align="center">
 
-### Have an idea worth building?
+<img src="./assets/footer.svg" width="100%" alt="Have an idea worth building?">
 
 <a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-8b7cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
 &nbsp;
 <a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-171b33?style=for-the-badge&logo=github&logoColor=white" alt="Browse my GitHub repositories"></a>
-
-<sub>Curiosity in. Good ideas out.</sub>
 
 </div>
