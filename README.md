@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/profile-hero.svg" width="100%" alt="Piyush Patel — Software Developer, surrounded by glowing 3D code-inspired artwork">
+<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/profile-hero.svg" width="100%" alt="Piyush Patel — Software Developer, with a floating 3D illustration">
 
 <br>
 
-<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-8b7cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 &nbsp;
-<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-171b33?style=for-the-badge&logo=googlemaps&logoColor=72e5ff" alt="Based in Vadodara, India">
+<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-f3f4f6?style=for-the-badge&logo=googlemaps&logoColor=4f46e5" alt="Based in Vadodara, India">
 
 </div>
 
@@ -62,7 +62,7 @@
 <img src="./assets/header-3d.svg" width="100%" alt="My contributions in 3D">
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D graph of my GitHub contributions">
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D graph of my GitHub contributions">
 </div>
 
 <br>
@@ -72,7 +72,7 @@
 **Public commit contributions over the last 365 days** · refreshed automatically every six hours.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/contribution-deck.svg" width="100%" alt="A 3D-style card chart of top public GitHub repositories and commit contributions from the last 365 days">
+<img src="https://raw.githubusercontent.com/piyush-1331/piyush-1331/main/assets/contribution-deck.svg" width="100%" alt="Bar chart of top public GitHub repositories and commit contributions from the last 365 days">
 </div>
 
 <!-- contribution-links:start -->
@@ -96,8 +96,8 @@
 
 <img src="./assets/footer.svg" width="100%" alt="Have an idea worth building?">
 
-<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-8b7cff?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
 &nbsp;
-<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-171b33?style=for-the-badge&logo=github&logoColor=white" alt="Browse my GitHub repositories"></a>
+<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-f3f4f6?style=for-the-badge&logo=github&logoColor=111827" alt="Browse my GitHub repositories"></a>
 
 </div>
