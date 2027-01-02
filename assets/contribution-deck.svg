@@ -2,7 +2,7 @@
   <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
   <rect x="1" y="1" width="898" height="614" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
   <text x="40" y="44" fill="#4b5563" font-size="18">Commits, last 365 days</text>
-  <text x="860" y="44" text-anchor="end" fill="#4b5563" font-size="18">Updated 2027-01-01</text>
+  <text x="860" y="44" text-anchor="end" fill="#4b5563" font-size="18">Updated 2027-01-02</text>
   <text x="40" y="92" fill="#111827" font-size="24" font-weight="600">Arjuna</text>
   <rect x="460" y="76" width="300" height="14" rx="7" fill="#f3f4f6"/>
   <rect x="460" y="76" width="300" height="14" rx="7" fill="#428bd7"/>
