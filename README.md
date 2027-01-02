@@ -20,7 +20,7 @@
 
 <img src="./assets/header-toolkit.svg" width="100%" alt="My tech toolkit">
 
-<img src="./assets/toolkit.svg" width="100%" alt="TypeScript, JavaScript, React, Node.js, Python, Java, HTML5 and CSS3">
+<img src="./assets/toolkit.svg" width="100%" alt="TypeScript, JavaScript, React, Node.js, Android, Python, Java, HTML5 and CSS3">
 
 <br>
 
