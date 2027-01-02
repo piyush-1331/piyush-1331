@@ -111,32 +111,34 @@ def fetch_repositories(token, start, end):
 
 def render_card(repository, index, maximum):
     y = 92 + index * 68
-    color = ACCENTS[index % len(ACCENTS)][1]
+    color = ACCENTS[index % len(ACCENTS)][0]
     name = repository["name"]
     if len(name) > 28:
         name = name[:27] + "\u2026"
     count = repository["count"]
     width = max(8, round(300 * count / maximum)) if maximum else 0
     return f"""
-  <text x="40" y="{y}" fill="#111827" font-size="24" font-weight="600">{html.escape(name)}</text>
-  <rect x="460" y="{y - 16}" width="300" height="14" rx="7" fill="#f3f4f6"/>
+  <text x="40" y="{y}" fill="#ffffff" font-size="24" font-weight="600">{html.escape(name)}</text>
+  <rect x="460" y="{y - 16}" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
   <rect x="460" y="{y - 16}" width="{width}" height="14" rx="7" fill="{color}"/>
-  <text x="860" y="{y}" text-anchor="end" fill="#111827" font-size="24" font-weight="800">{count}</text>
-  <path d="M40 {y + 26}H860" stroke="#e5e7eb"/>"""
+  <text x="860" y="{y}" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">{count}</text>
+  <path d="M40 {y + 26}H860" stroke="#ffffff" stroke-opacity=".25"/>"""
 
 
 def render_chart(repositories, end):
     maximum = max((item["count"] for item in repositories), default=0)
     rows = "".join(render_card(item, index, maximum) for index, item in enumerate(repositories))
     if not repositories:
-        rows = '<text x="40" y="92" fill="#4b5563" font-size="24">No public commits in this period yet.</text>'
+        rows = '<text x="40" y="92" fill="#ffffff" font-size="24">No public commits in this period yet.</text>'
     height = 72 + max(1, len(repositories)) * 68
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {height}" role="img" aria-label="Public commit contributions by repository over the last 365 days">
   <style>text{{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}}</style>
-  <rect x="1" y="1" width="898" height="{height - 2}" rx="24" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
-  <text x="40" y="44" fill="#4b5563" font-size="18">Commits, last 365 days</text>
-  <text x="860" y="44" text-anchor="end" fill="#4b5563" font-size="18">Updated {end:%Y-%m-%d}</text>{rows}
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#312e81"/><stop offset=".5" stop-color="#6d28d9"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs>
+  <rect width="900" height="{height}" rx="24" fill="url(#bg)"/>
+  <rect x="10" y="10" width="880" height="{height - 20}" rx="18" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".5"/>
+  <text x="40" y="44" fill="#ffffff" font-size="18">Commits, last 365 days</text>
+  <text x="860" y="44" text-anchor="end" fill="#ffffff" font-size="18">Updated {end:%Y-%m-%d}</text>{rows}
 </svg>
 """
 

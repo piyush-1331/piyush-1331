@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 &nbsp;
-<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-f3f4f6?style=for-the-badge&logo=googlemaps&logoColor=4f46e5" alt="Based in Vadodara, India">
+<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-6d28d9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Vadodara, India">
 
 </div>
 
@@ -20,7 +20,19 @@
 
 <img src="./assets/header-toolkit.svg" width="100%" alt="My tech toolkit">
 
-<img src="./assets/toolkit.svg" width="100%" alt="TypeScript, JavaScript, React, Node.js, Python, Java, HTML5 and CSS3">
+<div align="center">
+<a href="https://www.typescriptlang.org" title="TypeScript"><img src="./assets/tech-typescript.svg" width="23%" alt="TypeScript" title="TypeScript"></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="./assets/tech-javascript.svg" width="23%" alt="JavaScript" title="JavaScript"></a>
+<a href="https://react.dev" title="React"><img src="./assets/tech-react.svg" width="23%" alt="React" title="React"></a>
+<a href="https://nodejs.org" title="Node.js"><img src="./assets/tech-nodejs.svg" width="23%" alt="Node.js" title="Node.js"></a>
+<br>
+<a href="https://www.python.org" title="Python"><img src="./assets/tech-python.svg" width="23%" alt="Python" title="Python"></a>
+<a href="https://dev.java" title="Java"><img src="./assets/tech-java.svg" width="23%" alt="Java" title="Java"></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="./assets/tech-html5.svg" width="23%" alt="HTML5" title="HTML5"></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="./assets/tech-css3.svg" width="23%" alt="CSS3" title="CSS3"></a>
+<br>
+<sub>Hover to see the name · click to open the official site</sub>
+</div>
 
 <br>
 
@@ -62,7 +74,7 @@
 <img src="./assets/header-3d.svg" width="100%" alt="My contributions in 3D">
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D graph of my GitHub contributions">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D graph of my GitHub contributions">
 </div>
 
 <br>
@@ -98,6 +110,6 @@
 
 <a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
 &nbsp;
-<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-f3f4f6?style=for-the-badge&logo=github&logoColor=111827" alt="Browse my GitHub repositories"></a>
+<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Browse my GitHub repositories"></a>
 
 </div>
