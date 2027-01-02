@@ -1,48 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 616" role="img" aria-label="Public commit contributions by repository over the last 365 days">
   <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#312e81"/><stop offset=".5" stop-color="#6d28d9"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs>
-  <rect width="900" height="616" rx="24" fill="url(#bg)"/>
-  <rect x="10" y="10" width="880" height="596" rx="18" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".5"/>
+  <rect x="1" y="1" width="898" height="614" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
   <text x="40" y="44" fill="#ffffff" font-size="18">Commits, last 365 days</text>
   <text x="860" y="44" text-anchor="end" fill="#ffffff" font-size="18">Updated 2027-01-02</text>
   <text x="40" y="92" fill="#ffffff" font-size="24" font-weight="600">Arjuna</text>
   <rect x="460" y="76" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="76" width="300" height="14" rx="7" fill="#83f0ed"/>
+  <rect x="460" y="76" width="300" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="92" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">40</text>
   <path d="M40 118H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="160" fill="#ffffff" font-size="24" font-weight="600">Majestic</text>
   <rect x="460" y="144" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="144" width="135" height="14" rx="7" fill="#c4a3ff"/>
+  <rect x="460" y="144" width="135" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="160" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">18</text>
   <path d="M40 186H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="228" fill="#ffffff" font-size="24" font-weight="600">BookSphere</text>
   <rect x="460" y="212" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="212" width="52" height="14" rx="7" fill="#ffb3cf"/>
+  <rect x="460" y="212" width="52" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="228" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">7</text>
   <path d="M40 254H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="296" fill="#ffffff" font-size="24" font-weight="600">Complaint-Solver</text>
   <rect x="460" y="280" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="280" width="45" height="14" rx="7" fill="#ffe09a"/>
+  <rect x="460" y="280" width="45" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="296" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">6</text>
   <path d="M40 322H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="364" fill="#ffffff" font-size="24" font-weight="600">AgentHire-AI</text>
   <rect x="460" y="348" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="348" width="30" height="14" rx="7" fill="#9de7b7"/>
+  <rect x="460" y="348" width="30" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="364" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">4</text>
   <path d="M40 390H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="432" fill="#ffffff" font-size="24" font-weight="600">AgentTrust-Escrow-Network</text>
   <rect x="460" y="416" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="416" width="30" height="14" rx="7" fill="#bcacff"/>
+  <rect x="460" y="416" width="30" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="432" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">4</text>
   <path d="M40 458H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="500" fill="#ffffff" font-size="24" font-weight="600">Valut-X</text>
   <rect x="460" y="484" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="484" width="30" height="14" rx="7" fill="#ffb8a4"/>
+  <rect x="460" y="484" width="30" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="500" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">4</text>
   <path d="M40 526H860" stroke="#ffffff" stroke-opacity=".25"/>
   <text x="40" y="568" fill="#ffffff" font-size="24" font-weight="600">GameQuest</text>
   <rect x="460" y="552" width="300" height="14" rx="7" fill="#ffffff" fill-opacity=".2"/>
-  <rect x="460" y="552" width="22" height="14" rx="7" fill="#8ee0ff"/>
+  <rect x="460" y="552" width="22" height="14" rx="7" fill="#58a6ff"/>
   <text x="860" y="568" text-anchor="end" fill="#ffffff" font-size="24" font-weight="800">3</text>
   <path d="M40 594H860" stroke="#ffffff" stroke-opacity=".25"/>
 </svg>

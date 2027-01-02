@@ -4,9 +4,9 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-21262d?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 &nbsp;
-<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-6d28d9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Vadodara, India">
+<img src="https://img.shields.io/badge/BASED%20IN-VADODARA%2C%20INDIA-21262d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Vadodara, India">
 
 </div>
 
@@ -74,7 +74,7 @@
 <img src="./assets/header-3d.svg" width="100%" alt="My contributions in 3D">
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D graph of my GitHub contributions">
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D graph of my GitHub contributions">
 </div>
 
 <br>
@@ -108,8 +108,8 @@
 
 <img src="./assets/footer.svg" width="100%" alt="Have an idea worth building?">
 
-<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/piyush-patel-a30118249"><img src="https://img.shields.io/badge/LET'S%20CONNECT-21262d?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's connect on LinkedIn"></a>
 &nbsp;
-<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Browse my GitHub repositories"></a>
+<a href="https://github.com/piyush-1331?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20MY%20PROJECTS-21262d?style=for-the-badge&logo=github&logoColor=white" alt="Browse my GitHub repositories"></a>
 
 </div>

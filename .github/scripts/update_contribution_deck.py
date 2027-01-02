@@ -111,7 +111,7 @@ def fetch_repositories(token, start, end):
 
 def render_card(repository, index, maximum):
     y = 92 + index * 68
-    color = ACCENTS[index % len(ACCENTS)][0]
+    color = "#58a6ff"
     name = repository["name"]
     if len(name) > 28:
         name = name[:27] + "\u2026"
@@ -134,9 +134,7 @@ def render_chart(repositories, end):
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {height}" role="img" aria-label="Public commit contributions by repository over the last 365 days">
   <style>text{{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}}</style>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#312e81"/><stop offset=".5" stop-color="#6d28d9"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs>
-  <rect width="900" height="{height}" rx="24" fill="url(#bg)"/>
-  <rect x="10" y="10" width="880" height="{height - 20}" rx="18" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".5"/>
+  <rect x="1" y="1" width="898" height="{height - 2}" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
   <text x="40" y="44" fill="#ffffff" font-size="18">Commits, last 365 days</text>
   <text x="860" y="44" text-anchor="end" fill="#ffffff" font-size="18">Updated {end:%Y-%m-%d}</text>{rows}
 </svg>
