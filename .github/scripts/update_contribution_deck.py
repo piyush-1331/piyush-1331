@@ -117,17 +117,15 @@ def render_card(repository, index, maximum):
     full_name = html.escape(repository["full_name"])
     if len(full_name) > 42:
         full_name = full_name[:39] + "..."
-    name_size = 15 if len(repository["name"]) > 31 else 19
+    name_size = 19 if len(repository["name"]) > 28 else 23
     progress = round(140 * repository["count"] / maximum) if maximum else 0
     count = repository["count"]
 
     return f"""
   <g class="tile" style="animation-delay:-{(index % 4) * 0.6}s">
-    <rect x="{x}" y="{y + 5}" width="558" height="108" rx="16" fill="#080c1d" stroke="{accent_start}" stroke-opacity=".5"/>
     <rect x="{x}" y="{y}" width="558" height="108" rx="16" fill="url(#card)" stroke="{accent_start}" stroke-opacity=".55"/>
-    <path d="M{x + 1} {y + 15}Q{x + 1} {y + 1} {x + 16} {y + 1}H{x + 527}" fill="none" stroke="#f1f5ff" stroke-opacity=".28"/>
     <text x="{x + 21}" y="{y + 39}" fill="#f7f8ff" font-size="{name_size}" font-weight="700">{name}</text>
-    <text x="{x + 22}" y="{y + 60}" fill="#aab5d7" font-size="11">{full_name}</text>
+    <text x="{x + 22}" y="{y + 60}" fill="#c3cbe8" font-size="15">{full_name}</text>
     <rect x="{x + 22}" y="{y + 80}" width="140" height="4" rx="2" fill="#ffffff" fill-opacity=".1"/>
     <rect x="{x + 22}" y="{y + 80}" width="{progress}" height="4" rx="2" fill="url(#accent{index % len(ACCENTS)})"/>
     <g transform="translate({x + 405} {y + 25})" stroke="#edf8ff" stroke-opacity=".68" stroke-width="1">
@@ -138,7 +136,7 @@ def render_card(repository, index, maximum):
       <path d="M34 11 52 0v22L34 33Z" fill="{accent_end}" fill-opacity=".9"/>
     </g>
     <text x="{x + 512}" y="{y + 44}" text-anchor="middle" fill="{accent_start}" font-size="24" font-weight="800">{count}</text>
-    <text x="{x + 512}" y="{y + 63}" text-anchor="middle" fill="#aab5d7" font-size="9" letter-spacing="1">COMMITS</text>
+    <text x="{x + 512}" y="{y + 63}" text-anchor="middle" fill="#aab5d7" font-size="13" letter-spacing="1">COMMITS</text>
   </g>"""
 
 
@@ -171,13 +169,13 @@ def render_chart(repositories, end):
     <style>
       text{{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}}
       @keyframes hover{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-3px)}}}}
-      .tile{{transform-box:fill-box;transform-origin:center;filter:url(#shadow);animation:hover 5s ease-in-out infinite}}
+      .tile{{transform-box:fill-box;transform-origin:center;animation:none}}
       @media(prefers-reduced-motion:reduce){{.tile{{animation:none}}}}
     </style>
   </defs>
   <rect width="1200" height="620" rx="24" fill="url(#bg)"/>
-  <text x="31" y="36" fill="#81e8f0" font-size="12" font-weight="700" letter-spacing="3">REPOSITORY ACTIVITY · LAST 365 DAYS</text>
-  <text x="1168" y="37" text-anchor="end" fill="#aeb7da" font-size="11" letter-spacing="1">UPDATED {end:%Y-%m-%d} · COMMITS</text>
+  <text x="31" y="36" fill="#81e8f0" font-size="17" font-weight="700" letter-spacing="3">REPOSITORY ACTIVITY · LAST 365 DAYS</text>
+  <text x="1168" y="37" text-anchor="end" fill="#c3cbe8" font-size="15" letter-spacing="1">UPDATED {end:%Y-%m-%d} · COMMITS</text>
 {cards}
   <rect x=".75" y=".75" width="1198.5" height="618.5" rx="23.25" fill="none" stroke="#c4d1ff" stroke-opacity=".24" stroke-width="1.5"/>
 </svg>
